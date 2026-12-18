@@ -244,6 +244,15 @@ address {
     flex-direction: column;
     gap: 10px;
   }
+  nav {
+    width: 100%;
+    text-align: left;
+}
+
+nav ul {
+    justify-content: flex-start;
+    padding-left: 100px;
+}
 
   .hero h1 {
     font-size: 45px;
