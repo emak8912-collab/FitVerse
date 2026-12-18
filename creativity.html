@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ema Khanom">
+    <meta name="description" content="FitVerse Club BMI calculator.">
+    <title>Creativity | FitVerse Club</title>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- logo name left nav right -->
+    <header class="top-bar">
+        <div class="brand">
+            <img src="images/favicon.png" alt="FitVerse logo" class="logo-img">
+            <div>
+                <a href="index.html" class="logo">Fit<span>Verse</span></a>
+                <p class="header-tagline">Your Fitness, Your Universe.</p>
+            </div>
+        </div>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">About Us</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="creativity.html" class="active">Creativity</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="page-top">
+
+        <h1 class="page-title center">BMI <span>Calculator</span></h1>
+        <p class="page-intro">Enter your height and weight to find your Body Mass Index.</p>
+
+        <div class="bmi-layout">
+
+            <!-- CALCULATOR -->
+            <section class="form-card">
+                <h2>Your Numbers</h2>
+
+                <div class="bmi-inputs">
+                    <div>
+                        <label for="feet">Height (feet)</label>
+                        <input type="number" id="feet" placeholder="5">
+                    </div>
+                    <div>
+                        <label for="inches">Height (inches)</label>
+                        <input type="number" id="inches" placeholder="6">
+                    </div>
+                </div>
+
+                <label for="weight">Weight (pounds)</label>
+                <input type="number" id="weight" placeholder="150">
+
+                <button type="button" id="bmi-btn" class="form-btn">Calculate</button>
+                <p id="bmi-result"></p>
+            </section>
+
+            <!-- BMI CHART -->
+            <section class="form-card">
+                <h2>BMI Chart</h2>
+                <table class="bmi-table">
+                    <tr>
+                        <th>BMI</th>
+                        <th>Category</th>
+                    </tr>
+                    <tr>
+                        <td>Below 18.5</td>
+                        <td>Underweight</td>
+                    </tr>
+                    <tr>
+                        <td>18.5 - 24.9</td>
+                        <td>Normal weight</td>
+                    </tr>
+                    <tr>
+                        <td>25 - 29.9</td>
+                        <td>Overweight</td>
+                    </tr>
+                    <tr>
+                        <td>30 and above</td>
+                        <td>Obese</td>
+                    </tr>
+                </table>
+                <p class="note">BMI is a general guide. Ask one of our trainers for a full fitness check.</p>
+            </section>
+
+        </div>
+
+
+
+        <section class="form-card wod-card">
+    <h2>Workout of the Day</h2>
+    <p>Not sure what to train today? Click the button to get a random workout.</p>
+
+    <button type="button" id="workout-btn" class="form-btn">Get My Workout</button>
+
+    <p id="workout-result" class="workout-result"></p>
+</section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-box">
+            <section aria-labelledby="footer-contact">
+                <h2 id="footer-contact">Contact</h2>
+                <address>
+                    <p>123 Maple Avenue<br>Brooklyn, NY 11220</p>
+                    <p>Phone: <a href="tel:+17185550147">(718) 555-0147</a></p>
+                    <p>Email: <a href="mailto:hello@fitverse.example">hello@fitverse.example</a></p>
+                </address>
+            </section>
+
+            <section aria-labelledby="footer-social">
+                <h2 id="footer-social">Follow Us</h2>
+                <ul class="footer-links">
+                    <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                    <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                    <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+                </ul>
+            </section>
+
+            <section class="credits">
+                <h2>Image Credits</h2>
+                <ul>
+                                    <li>Logo: Adapted from a template by <a href="https://www.canva.com/templates/EAGq2iestoE-black-green-simple-fitness-logo/" target="_blank" rel="noopener">Stevcreative</a> on Canva.</li>
+                </ul>
+            </section>
+        </div>
+
+        <p class="copyright">&copy; 2026 Fitverse Club. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js">
+</script>
+</body>
+</html>

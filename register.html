@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ema Khanom">
+    <meta name="description" content="Register for a FitVerse Club membership.">
+    <title>Register | FitVerse Club</title>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+
+    <header class="top-bar">
+        <div class="brand">
+            <img src="images/favicon.png" alt="FitVerse logo" class="logo-img">
+            <div>
+                <a href="index.html" class="logo">Fit<span>Verse</span></a>
+                <p class="header-tagline">Your Fitness, Your Universe.</p>
+            </div>
+        </div>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">About Us</a></li>
+                <li><a href="register.html" class="active">Register</a></li>
+                <li><a href="creativity.html">Creativity</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="page-top">
+
+        <section class="register-layout">
+            <div class="register-info">
+                <h1 class="page-title">Become a <span>Member</span></h1>
+                <p>Fill out the form to join FitVerse Club. Our team will contact you to finish your membership.</p>
+                <img src="images/pexels.jpg" alt="Gym with weights and training equipment" class="register-img">
+                <ul class="perks">
+                    <li>Access to all equipment</li>
+                    <li>Free first personal training session</li>
+                    <li>Group classes every day</li>
+                </ul>
+            </div>
+
+            <!-- Right form -->
+            <form id="membership-form" class="form-card" novalidate>
+
+                <h2>Membership Registration</h2>
+                 <fieldset>
+                <legend>Personal Info</legend>
+
+                <div class="form-group">
+                    <label for="first-name">First Name:</label>
+                      <input type="text" id="first-name" name="first-name" placeholder="Jane" required>
+                   <span class="error" id="first-name-error"></span> 
+                </div>
+
+                <div class="form-group">
+                    <label for="last-name">Last Name:</label>
+                    <input type="text" id="last-name" name="last-name" placeholder="Doe" required>
+                    <span class="error" id="last-name-error"></span> 
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                    <span class="error" id="email-error"></span> 
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="555-123-4567" required>
+                    <span class="error" id="phone-error"></span> 
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Age (16–99):</label>
+                    <input type="number" id="age" name="age" placeholder="25" required>
+                                        <span class="error" id="age-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="At least 6 characters" required>
+                                        <span class="error" id="password-error"></span>
+                </div>
+
+                </fieldset>
+
+                <fieldset>
+                <legend>Membership Details</legend>
+                <div class="form-group">
+                                        <label for="membership">Membership Type:</label>
+
+                      <select id="membership" name="membership">
+                        <option value="">-- Choose one --</option>
+                        <option value="basic">Basic</option>
+                        <option value="premium">Premium</option>
+                        <option value="vip">VIP</option>
+                        <option value="student">Student</option>
+                        <option value="family">Family</option>
+                    </select>
+                <span class="error" id="membership-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="goal">Fitness Goal:</label>
+                    <textarea id="goal" name="goal" rows="1" placeholder="Example: I want to get stronger" required></textarea>
+                    <span class="error" id="goal-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Time:</label>
+
+                    <input type="radio" id="morning" name="time" value="morning" required>
+                    <label for="morning">Morning</label>
+
+                    <input type="radio" id="afternoon" name="time" value="afternoon">
+                    <label for="afternoon">Afternoon</label>
+
+                    <input type="radio" id="evening" name="time" value="evening">
+                    <label for="evening">Evening</label>
+                        <span class="error" id="time-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the terms &amp; conditions</label>
+                 <span class="error" id="terms-error"></span>
+                </div>
+                 </fieldset>
+
+                <button type="submit" class="form-btn">Register</button>
+                   <p id="form-message" class="success"></p>
+
+                <button type="button" id="clear-btn" class="form-btn">Clear Entries</button>
+
+            </form>
+
+        </section>
+
+        <section class="form-card">
+            <h2>Membership Plans and Policies</h2>
+                      <table class="bmi-table">
+                <thead>
+                <tr>
+                    <th scope="col">Plan</th>
+                    <th scope="col">Price</th>
+                    <th scope="col">Included</th>
+                    <th scope="col">Cancellation</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>Basic</td>
+                    <td>$25 / month</td>
+                    <td>Gym floor and cardio machines</td>
+                    <td>30 days notice</td>
+                </tr>
+                <tr>
+                    <td>Premium</td>
+                    <td>$45 / month</td>
+                    <td>Basic + group classes</td>
+                    <td>30 days notice</td>
+                </tr>
+                <tr>
+                    <td>VIP</td>
+                    <td>$70 / month</td>
+                    <td>Premium + personal trainer</td>
+                    <td>30 days notice</td>
+                </tr>
+                <tr>
+                    <td>Student</td>
+                    <td>$20 / month</td>
+                    <td>Same as Basic (student ID needed)</td>
+                    <td>30 days notice</td>
+                </tr>
+                <tr>
+                    <td>Family</td>
+                    <td>$80 / month</td>
+                    <td>Premium for up to 4 people</td>
+                    <td>30 days notice</td>
+                </tr>
+                </tbody>
+            </table>  
+        </section>
+    </main>
+ <!-- FOOTER -->
+    <footer>
+        <div class="footer-box">
+            <section aria-labelledby="footer-contact">
+                <h2 id="footer-contact">Contact</h2>
+                <address>
+                    <p>123 Maple Avenue<br>Brooklyn, NY 11220</p>
+                    <p>Phone: <a href="tel:+17185550147">(718) 555-0147</a></p>
+                    <p>Email: <a href="mailto:hello@fitverse.example">hello@fitverse.example</a></p>
+                </address>
+            </section>
+
+            <section aria-labelledby="footer-social">
+                <h2 id="footer-social">Follow Us</h2>
+                <ul class="footer-links">
+                    <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                    <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                    <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+                </ul>
+            </section>
+
+            <section class="credits">
+                <h2>Image Credits</h2>
+                <ul>
+                                       <li>Gym photo by <a href="https://www.pexels.com/photo/a-man-in-purple-shirt-walking-in-the-gym-13104546/" target="_blank" rel="noopener">Sarazh Izmailov</a> on Pexels.</li>
+                </ul>
+            </section>
+        </div>
+
+        <p class="copyright">&copy; 2026 Fitverse Club. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
