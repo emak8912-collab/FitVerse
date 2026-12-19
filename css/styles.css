@@ -852,3 +852,14 @@ align-self: flex-start;
     text-align: left;
 }
 }
+@media screen and (max-width: 600px) {
+table {
+width: 100%;
+table-layout: fixed;
+font-size: 12px;
+}
+th, td {
+    padding: 6px;
+    overflow-wrap: anywhere;
+}
+}
